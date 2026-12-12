@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0018-4sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Math
 |  |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0007-reverse-integer) |
 | [0012-integer-to-roman](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0013-roman-to-integer) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Hash Table
 |  |
@@ -104,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0011-container-with-most-water) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Trie
 |  |
 | ------- |
@@ -114,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0015-3sum) |
 | [0016-3sum-closest](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/0018-4sum) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/MdFahadHossain006/LEET-CODE-SOLVE/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Stack
 |  |
 | ------- |
